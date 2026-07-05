@@ -1,207 +1,428 @@
-/* ==========================================
-   FOOTER
-========================================== */
+/*==================================================
+                    FOOTER
+==================================================*/
 
 .footer{
     background:#080808;
-    padding:70px 0 25px;
-    border-top:1px solid #222;
+    color:#fff;
+   
 }
 
-/* ==========================================
-   LOGO
-========================================== */
+/*==================================================
+                NEWSLETTER
+==================================================*/
+
+.footerNewsletter{
+    background:linear-gradient(90deg,#b30000,#ff1e1e);
+    padding:45px 0;
+}
+
+.footerNewsletter h3{
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.footerNewsletter p{
+    margin:0;
+    color:#f5f5f5;
+    font-size:16px;
+}
+
+.newsletterForm{
+    display:flex;
+    justify-content:end;
+    gap:15px;
+}
+
+.newsletterForm input{
+
+    width:100%;
+    max-width:420px;
+
+    height:55px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:50px;
+
+    padding:0 25px;
+
+    font-size:15px;
+
+}
+
+.newsletterForm button{
+
+    height:55px;
+
+    border:none;
+
+    background:#000;
+
+    color:#fff;
+
+    border-radius:50px;
+
+    padding:0 30px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.newsletterForm button:hover{
+
+    background:#222;
+
+}
+
+/*==================================================
+                MAIN FOOTER
+==================================================*/
+
+.footer .container{
+
+    padding-top:70px;
+    padding-bottom:35px;
+
+}
 
 .footerLogo{
-    color:#fff;
-    font-size:36px;
+
+    font-size:42px;
+
     font-weight:800;
+
     margin-bottom:20px;
+
 }
 
 .footerLogo span{
+
     color:#d10000;
+
 }
 
-/* ==========================================
-   DESCRIPTION
-========================================== */
+.footerDescription{
 
-.footerText{
-    color:#b8b8b8;
+    color:#c8c8c8;
+
     line-height:1.8;
-    font-size:15px;
-    margin-bottom:25px;
+
+    margin-bottom:30px;
+
 }
 
-/* ==========================================
-   CONTACT
-========================================== */
-
-.footerContact p{
-    color:#d5d5d5;
-    margin-bottom:15px;
-    display:flex;
-    align-items:center;
-    gap:12px;
-    font-size:15px;
-}
-
-.footerContact i{
-    color:#d10000;
-    font-size:18px;
-}
-
-/* ==========================================
-   HEADINGS
-========================================== */
-
-.footer h4{
-    color:#fff;
-    font-size:20px;
-    font-weight:700;
-    margin-bottom:25px;
-}
-
-/* ==========================================
-   LINKS
-========================================== */
-
-.footer ul{
-    list-style:none;
-    padding:0;
-    margin:0;
-}
-
-.footer ul li{
-    margin-bottom:14px;
-}
-
-.footer ul li a{
-    color:#b8b8b8;
-    text-decoration:none;
-    transition:.3s;
-    font-size:15px;
-}
-
-.footer ul li a:hover{
-    color:#d10000;
-    padding-left:6px;
-}
-
-/* ==========================================
-   SOCIAL
-========================================== */
+/*==================================================
+                SOCIAL
+==================================================*/
 
 .socialIcons{
+
     display:flex;
-    gap:12px;
-    flex-wrap:wrap;
+
+    gap:15px;
+
 }
 
 .socialIcons a{
-    width:45px;
-    height:45px;
-    border-radius:50%;
+
+    width:48px;
+
+    height:48px;
+
     background:#171717;
+
     display:flex;
+
     justify-content:center;
+
     align-items:center;
+
+    border-radius:50%;
+
     text-decoration:none;
+
     transition:.3s;
-    border:1px solid #2b2b2b;
+
 }
 
 .socialIcons a i{
+
     color:#fff;
+
     font-size:20px;
+
 }
 
 .socialIcons a:hover{
+
     background:#d10000;
+
     transform:translateY(-5px);
+
 }
 
-/* ==========================================
-   DIVIDER
-========================================== */
-
-.footer hr{
-    border-color:#2b2b2b;
-    margin:50px 0 25px;
-}
-
-/* ==========================================
-   COPYRIGHT
-========================================== */
-
-.copyright{
-    text-align:center;
-    color:#8f8f8f;
-    font-size:15px;
-}
-
-/* ==========================================
-   RESPONSIVE
-========================================== */
-
-@media(max-width:991px){
-
-.footer{
-    text-align:center;
-}
-
-.footerContact p{
-    justify-content:center;
-}
-
-.socialIcons{
-    justify-content:center;
-}
+/*==================================================
+                HEADINGS
+==================================================*/
 
 .footer h4{
-    margin-top:20px;
-}
+
+    font-size:22px;
+
+    margin-bottom:25px;
+
+    font-weight:700;
 
 }
 
-@media(max-width:767px){
+/*==================================================
+                LINKS
+==================================================*/
 
-.footer{
-    padding:60px 0 20px;
+.footer ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
 }
 
-.footerLogo{
-    font-size:30px;
-}
+.footer ul li{
 
-.footerText{
-    font-size:14px;
-}
+    margin-bottom:15px;
 
-.footer h4{
-    font-size:18px;
 }
 
 .footer ul li a{
-    font-size:14px;
+
+    text-decoration:none;
+
+    color:#bdbdbd;
+
+    transition:.3s;
+
 }
 
-.footerContact p{
-    font-size:14px;
+.footer ul li a:hover{
+
+    color:#d10000;
+
+    padding-left:6px;
+
 }
 
-.socialIcons a{
-    width:42px;
-    height:42px;
+/*==================================================
+                CONTACT
+==================================================*/
+
+.contactItem{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:18px;
+
 }
 
-.socialIcons a i{
-    font-size:18px;
+.contactItem i{
+
+    color:#d10000;
+
+    font-size:20px;
+
+    min-width:20px;
+
+}
+
+.contactItem span{
+
+    color:#d5d5d5;
+
+}
+
+
+
+/*==================================================
+                COPYRIGHT
+==================================================*/
+
+.footer hr{
+
+    border-color:#252525;
+
+    margin:50px 0 25px;
+
 }
 
 .copyright{
+
+    text-align:center;
+
+    color:#a6a6a6;
+
+    font-size:15px;
+
+}
+
+/*==================================================
+                TABLET
+==================================================*/
+
+@media(max-width:991px){
+
+.footerNewsletter{
+
+    text-align:center;
+
+}
+
+.newsletterForm{
+
+    justify-content:center;
+
+    margin-top:25px;
+
+}
+
+.footerLogo{
+
+    text-align:center;
+
+}
+
+.footerDescription{
+
+    text-align:center;
+
+}
+
+.socialIcons{
+
+    justify-content:center;
+
+    margin-bottom:35px;
+
+}
+
+.footer h4{
+
+    margin-top:20px;
+
+}
+
+.paymentSection{
+
+    margin-top:40px;
+
+}
+
+}
+
+/*==================================================
+                MOBILE
+==================================================*/
+
+@media(max-width:767px){
+
+.footerNewsletter{
+
+    padding:35px 20px;
+
+}
+
+.footerNewsletter h3{
+
+    font-size:28px;
+
+}
+
+.footerNewsletter p{
+
+    font-size:14px;
+
+}
+
+.newsletterForm{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.newsletterForm input{
+
+    max-width:100%;
+
+}
+
+.newsletterForm button{
+
+    width:100%;
+
+}
+
+.footer{
+
+    text-align:center;
+
+}
+
+.footerLogo{
+
+    font-size:34px;
+
+}
+
+.footerDescription{
+
+    font-size:14px;
+
+}
+
+.contactItem{
+
+    justify-content:center;
+
+}
+
+.paymentIcons{
+
+    gap:10px;
+
+}
+
+.payBox{
+
+    width:75px;
+
+    height:48px;
+
+    font-size:14px;
+
+}
+
+.footer h4{
+
+    margin-top:25px;
+
+}
+
+.copyright{
+
     font-size:13px;
+
 }
 
 }
