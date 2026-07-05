@@ -1,0 +1,221 @@
+/*=========================================
+        TESTIMONIAL SECTION
+=========================================*/
+
+.testimonialSection{
+    background:#0b0b0b;
+    padding:80px 0;
+}
+
+/*=========================================
+        SECTION TITLE
+=========================================*/
+
+.sectionTitle{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.sectionTitle h2{
+    color:#fff;
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.sectionTitle p{
+    color:#bdbdbd;
+    font-size:16px;
+}
+
+/*=========================================
+        REVIEW CARD
+=========================================*/
+
+.reviewCard{
+
+    background:#171717;
+
+    border:1px solid #292929;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    transition:.35s ease;
+
+    height:100%;
+
+}
+
+.reviewCard:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#d10000;
+
+    box-shadow:0 12px 30px rgba(209,0,0,.18);
+
+}
+
+/*=========================================
+        STARS
+=========================================*/
+
+.stars{
+
+    color:#ffc107;
+
+    font-size:18px;
+
+    letter-spacing:2px;
+
+    margin-bottom:18px;
+
+}
+
+/*=========================================
+        REVIEW TEXT
+=========================================*/
+
+.reviewCard p{
+
+    color:#d6d6d6;
+
+    line-height:1.8;
+
+    font-size:15px;
+
+    min-height:110px;
+
+}
+
+/*=========================================
+        USER
+=========================================*/
+
+.reviewUser{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.reviewUser img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:2px solid #d10000;
+
+}
+
+.reviewUser h5{
+
+    color:#fff;
+
+    font-size:18px;
+
+    margin:0;
+
+}
+
+.reviewUser span{
+
+    color:#9d9d9d;
+
+    font-size:14px;
+
+}
+
+/*=========================================
+        RESPONSIVE
+=========================================*/
+
+@media(max-width:992px){
+
+.sectionTitle h2{
+
+    font-size:34px;
+
+}
+
+.reviewCard{
+
+    padding:25px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.testimonialSection{
+
+    padding:60px 0;
+
+}
+
+.sectionTitle{
+
+    margin-bottom:35px;
+
+}
+
+.sectionTitle h2{
+
+    font-size:30px;
+
+}
+
+.sectionTitle p{
+
+    font-size:14px;
+
+}
+
+.reviewCard{
+
+    padding:20px;
+
+}
+
+.reviewCard p{
+
+    min-height:auto;
+
+    font-size:14px;
+
+}
+
+.reviewUser img{
+
+    width:50px;
+
+    height:50px;
+
+}
+
+.reviewUser h5{
+
+    font-size:16px;
+
+}
+
+.reviewUser span{
+
+    font-size:13px;
+
+}
+
+}

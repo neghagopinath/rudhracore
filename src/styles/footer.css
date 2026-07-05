@@ -1,0 +1,207 @@
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer{
+    background:#080808;
+    padding:70px 0 25px;
+    border-top:1px solid #222;
+}
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.footerLogo{
+    color:#fff;
+    font-size:36px;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.footerLogo span{
+    color:#d10000;
+}
+
+/* ==========================================
+   DESCRIPTION
+========================================== */
+
+.footerText{
+    color:#b8b8b8;
+    line-height:1.8;
+    font-size:15px;
+    margin-bottom:25px;
+}
+
+/* ==========================================
+   CONTACT
+========================================== */
+
+.footerContact p{
+    color:#d5d5d5;
+    margin-bottom:15px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:15px;
+}
+
+.footerContact i{
+    color:#d10000;
+    font-size:18px;
+}
+
+/* ==========================================
+   HEADINGS
+========================================== */
+
+.footer h4{
+    color:#fff;
+    font-size:20px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+/* ==========================================
+   LINKS
+========================================== */
+
+.footer ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.footer ul li{
+    margin-bottom:14px;
+}
+
+.footer ul li a{
+    color:#b8b8b8;
+    text-decoration:none;
+    transition:.3s;
+    font-size:15px;
+}
+
+.footer ul li a:hover{
+    color:#d10000;
+    padding-left:6px;
+}
+
+/* ==========================================
+   SOCIAL
+========================================== */
+
+.socialIcons{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.socialIcons a{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#171717;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    transition:.3s;
+    border:1px solid #2b2b2b;
+}
+
+.socialIcons a i{
+    color:#fff;
+    font-size:20px;
+}
+
+.socialIcons a:hover{
+    background:#d10000;
+    transform:translateY(-5px);
+}
+
+/* ==========================================
+   DIVIDER
+========================================== */
+
+.footer hr{
+    border-color:#2b2b2b;
+    margin:50px 0 25px;
+}
+
+/* ==========================================
+   COPYRIGHT
+========================================== */
+
+.copyright{
+    text-align:center;
+    color:#8f8f8f;
+    font-size:15px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:991px){
+
+.footer{
+    text-align:center;
+}
+
+.footerContact p{
+    justify-content:center;
+}
+
+.socialIcons{
+    justify-content:center;
+}
+
+.footer h4{
+    margin-top:20px;
+}
+
+}
+
+@media(max-width:767px){
+
+.footer{
+    padding:60px 0 20px;
+}
+
+.footerLogo{
+    font-size:30px;
+}
+
+.footerText{
+    font-size:14px;
+}
+
+.footer h4{
+    font-size:18px;
+}
+
+.footer ul li a{
+    font-size:14px;
+}
+
+.footerContact p{
+    font-size:14px;
+}
+
+.socialIcons a{
+    width:42px;
+    height:42px;
+}
+
+.socialIcons a i{
+    font-size:18px;
+}
+
+.copyright{
+    font-size:13px;
+}
+
+}

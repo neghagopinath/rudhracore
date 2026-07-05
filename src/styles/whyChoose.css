@@ -1,0 +1,111 @@
+/*==========================
+WHY CHOOSE
+==========================*/
+
+.why-section{
+
+    background:#0f0f0f;
+
+    padding:80px 0;
+
+}
+
+.why-card{
+
+    background:#181818;
+
+    border:1px solid #222;
+
+    border-radius:18px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    height:100%;
+
+}
+
+.why-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#c40000;
+
+    box-shadow:0 12px 30px rgba(255,0,0,.15);
+
+}
+
+.icon-box{
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    background:#c40000;
+
+    color:#fff;
+
+    margin:0 auto 20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.icon-box i{
+
+    font-size:34px;
+
+}
+
+.why-card h4{
+
+    color:#fff;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.why-card p{
+
+    color:#bdbdbd;
+
+    line-height:1.8;
+
+    margin:0;
+
+}
+
+@media(max-width:768px){
+
+.why-section{
+
+    padding:60px 0;
+
+}
+
+.icon-box{
+
+    width:70px;
+
+    height:70px;
+
+}
+
+.icon-box i{
+
+    font-size:28px;
+
+}
+
+}

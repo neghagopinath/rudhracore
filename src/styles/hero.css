@@ -1,0 +1,510 @@
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section{
+    background:#0b0b0b;
+    padding:20px 0;
+}
+
+/* =========================
+   CAROUSEL
+========================= */
+
+#heroSlider{
+    border-radius:22px;
+    overflow:hidden;
+    border:1px solid #2a2a2a;
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+}
+
+.hero-banner{
+    height:520px;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    position:relative;
+}
+
+.hero-overlay{
+
+    width:100%;
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        rgba(0,0,0,.92) 0%,
+        rgba(0,0,0,.75) 35%,
+        rgba(0,0,0,.25) 70%,
+        rgba(0,0,0,.1) 100%
+    );
+
+}
+
+.hero-overlay .row{
+
+    height:100%;
+
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.hero-content{
+
+    padding-left:90px;
+
+}
+
+.hero-subtitle{
+
+    color:#ffffff;
+
+    letter-spacing:8px;
+
+    font-size:15px;
+
+    margin-bottom:18px;
+
+    text-transform:uppercase;
+
+}
+
+.hero-content h1{
+
+    color:#fff;
+
+    font-size:74px;
+
+    line-height:1.05;
+
+    font-weight:800;
+
+    margin-bottom:25px;
+
+}
+
+.hero-content h1 span{
+
+    display:block;
+
+    color:#c40000;
+
+}
+
+.hero-description{
+
+    color:#d8d8d8;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    max-width:520px;
+
+    margin-bottom:40px;
+
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.shop-btn{
+
+    background:#c40000;
+
+    color:white;
+
+    border:none;
+
+    padding:18px 38px;
+
+    border-radius:10px;
+
+    font-weight:700;
+
+    transition:.3s;
+
+}
+
+.shop-btn:hover{
+
+    background:#ff2020;
+
+}
+
+.explore-btn{
+
+    background:transparent;
+
+    color:white;
+
+    border:1px solid #999;
+
+    padding:18px 38px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.explore-btn:hover{
+
+    background:white;
+
+    color:black;
+
+}
+
+/* =========================
+   OFFER CIRCLE
+========================= */
+
+.discount-circle{
+
+    position:absolute;
+
+    top:40px;
+
+    right:40px;
+
+    width:170px;
+
+    height:170px;
+
+    border-radius:50%;
+
+    background:#b00000;
+
+    border:4px solid rgba(255,255,255,.15);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.discount-circle small{
+
+    font-size:20px;
+
+    font-weight:700;
+
+}
+
+.discount-circle h2{
+
+    font-size:60px;
+
+    margin:0;
+
+    line-height:1;
+
+    font-weight:800;
+
+}
+
+.discount-circle span{
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+/* =========================
+   ARROWS
+========================= */
+
+.carousel-control-prev,
+.carousel-control-next{
+
+    width:7%;
+
+    opacity:1;
+
+}
+
+.hero-arrow{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:rgba(0,0,0,.55);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.3s;
+
+}
+
+.hero-arrow i{
+
+    color:white;
+
+    font-size:28px;
+
+}
+
+.hero-arrow:hover{
+
+    background:#c40000;
+
+}
+
+/* =========================
+   INDICATORS
+========================= */
+
+.carousel-indicators{
+
+    bottom:25px;
+
+}
+
+.carousel-indicators button{
+
+    width:13px !important;
+
+    height:13px !important;
+
+    border-radius:50%;
+
+    margin:0 6px !important;
+
+    background:white !important;
+
+    opacity:.5;
+
+}
+
+.carousel-indicators .active{
+
+    background:#ff0000 !important;
+
+    opacity:1;
+
+    transform:scale(1.25);
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:1200px){
+
+.hero-content{
+
+    padding-left:50px;
+
+}
+
+.hero-content h1{
+
+    font-size:60px;
+
+}
+
+.hero-banner{
+
+    height:470px;
+
+}
+
+}
+
+@media(max-width:992px){
+
+.hero-banner{
+
+    height:500px;
+
+}
+
+.hero-content{
+
+    padding:40px;
+
+}
+
+.hero-content h1{
+
+    font-size:46px;
+
+}
+
+.hero-subtitle{
+
+    letter-spacing:4px;
+
+    font-size:13px;
+
+}
+
+.hero-description{
+
+    font-size:18px;
+
+}
+
+.discount-circle{
+
+    width:130px;
+
+    height:130px;
+
+    top:20px;
+
+    right:20px;
+
+}
+
+.discount-circle h2{
+
+    font-size:42px;
+
+}
+
+.discount-circle span{
+
+    font-size:22px;
+
+}
+
+.hero-arrow{
+
+    width:45px;
+
+    height:45px;
+
+}
+
+.hero-arrow i{
+
+    font-size:22px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero-banner{
+
+    height:420px;
+
+}
+
+.hero-content{
+
+    padding:25px;
+
+}
+
+.hero-content h1{
+
+    font-size:38px;
+
+}
+
+.hero-description{
+
+    font-size:16px;
+
+    margin-bottom:25px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.shop-btn,
+.explore-btn{
+
+    width:100%;
+
+}
+
+.discount-circle{
+
+    display:none;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero-banner{
+
+    height:380px;
+
+}
+
+.hero-content h1{
+
+    font-size:32px;
+
+}
+
+.hero-subtitle{
+
+    font-size:11px;
+
+    letter-spacing:3px;
+
+}
+
+.hero-description{
+
+    font-size:15px;
+
+}
+
+.hero-arrow{
+
+    width:38px;
+
+    height:38px;
+
+}
+
+.hero-arrow i{
+
+    font-size:18px;
+
+}
+
+}

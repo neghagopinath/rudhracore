@@ -1,0 +1,14 @@
+body {
+  background: #000;
+}
+
+/* Navbar glow border feel */
+.navbar {
+  background: #000 !important;
+}
+
+/* Hover effect like Astrotalk style */
+.nav-link:hover {
+  color: red !important;
+  transition: 0.3s;
+}

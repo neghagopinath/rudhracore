@@ -1,0 +1,62 @@
+.category-navbar{
+    background:#111;
+    border-top:1px solid #222;
+    border-bottom:1px solid #222;
+}
+
+.category-btn{
+    background:#b30000;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.category-btn:hover{
+    background:#d50000;
+    color:white;
+}
+
+.category-navbar .nav-link{
+    color:#fff !important;
+    margin:0 8px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.category-navbar .nav-link:hover{
+    color:#ff3b30 !important;
+}
+
+.dropdown-menu{
+    border:none;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.dropdown-item{
+    padding:10px 20px;
+}
+
+.dropdown-item:hover{
+    background:#b30000;
+    color:white;
+}
+
+@media(max-width:991px){
+
+.category-navbar .navbar-nav{
+    margin-top:15px;
+}
+
+.category-btn{
+    width:100%;
+    margin-bottom:15px;
+}
+
+.category-navbar .nav-link{
+    padding:12px 0;
+}
+
+}

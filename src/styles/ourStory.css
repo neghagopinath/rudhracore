@@ -1,0 +1,228 @@
+/*=========================================
+            OUR STORY SECTION
+=========================================*/
+
+.ourStorySection{
+    background:#0b0b0b;
+    padding:90px 0;
+}
+
+/*=========================================
+            IMAGE
+=========================================*/
+
+.storyImage{
+    overflow:hidden;
+    border-radius:20px;
+    border:1px solid #262626;
+    transition:.4s;
+}
+
+.storyImage img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.storyImage:hover img{
+    transform:scale(1.05);
+}
+
+/*=========================================
+            TAG
+=========================================*/
+
+.storyTag{
+    display:inline-block;
+    background:#d10000;
+    color:#fff;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:1px;
+    margin-bottom:20px;
+}
+
+/*=========================================
+            HEADING
+=========================================*/
+
+.ourStorySection h2{
+    color:#ffffff;
+    font-size:58px;
+    font-weight:800;
+    line-height:1.15;
+    margin-bottom:25px;
+    letter-spacing:-1px;
+}
+
+/*=========================================
+            PARAGRAPH
+=========================================*/
+
+.ourStorySection p{
+    color:#bdbdbd;
+    line-height:1.9;
+    font-size:16px;
+    margin-bottom:18px;
+}
+
+/*=========================================
+            FEATURES
+=========================================*/
+
+.storyFeature{
+
+    background:#171717;
+
+    border:1px solid #262626;
+
+    border-radius:14px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:16px;
+
+    transition:.35s;
+
+    height:100%;
+
+}
+
+.storyFeature:hover{
+
+    border-color:#d10000;
+
+    transform:translateY(-5px);
+
+    box-shadow:0 8px 20px rgba(209,0,0,.18);
+
+}
+
+.storyFeature i{
+
+    font-size:22px;
+
+    color:#d10000;
+
+}
+
+.storyFeature span{
+
+    color:#fff;
+
+    font-weight:500;
+
+    font-size:15px;
+
+}
+
+/*=========================================
+            BUTTON
+=========================================*/
+
+.storyBtn{
+
+    background:#d10000;
+
+    color:#fff;
+
+    border:none;
+
+    padding:14px 32px;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.storyBtn:hover{
+
+    background:#ff2a2a;
+
+    transform:translateY(-2px);
+
+}
+
+/*=========================================
+            RESPONSIVE
+=========================================*/
+
+@media(max-width:991px){
+
+.storyImage{
+    margin-bottom:40px;
+}
+
+.ourStorySection h2{
+    font-size:46px;
+}
+
+}
+
+@media(max-width:768px){
+
+.ourStorySection{
+
+    padding:70px 0;
+
+}
+
+.storyTag{
+
+    font-size:13px;
+
+    padding:7px 16px;
+
+}
+
+.ourStorySection h2{
+
+    font-size:28px;
+
+}
+
+.ourStorySection p{
+
+    font-size:15px;
+
+}
+
+.storyFeature{
+
+    padding:14px;
+
+}
+
+.storyFeature i{
+
+    font-size:20px;
+
+}
+
+.storyFeature span{
+
+    font-size:14px;
+
+}
+
+.storyBtn{
+
+    width:100%;
+
+    padding:14px;
+
+}
+
+}
